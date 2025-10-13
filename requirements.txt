@@ -1,0 +1,7 @@
+fastmcp>=0.5
+numpy>=1.24
+matplotlib>=3.7
+# Optional but recommended for Sionna-backed constellations
+# tensorflow>=2.12
+# sionna>=1.1.0
+
