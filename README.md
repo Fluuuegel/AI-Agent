@@ -46,3 +46,9 @@ Example calls
 
 Returned images are base64-encoded PNGs; decode to view or save.
 
+
+
+
+
+
+
